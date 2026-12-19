@@ -1,6 +1,6 @@
 ---
 name: sigmaos-security-monitor-maintenance
-description: Maintain SigmaOS-security-monitor (system): Security monitor component for SigmaOS
+description: "Maintain SigmaOS-security-monitor (system): Security monitor component for SigmaOS"
 ---
 
 # SigmaOS-security-monitor Maintenance & Parity Skill
