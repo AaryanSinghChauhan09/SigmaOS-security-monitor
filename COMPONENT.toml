@@ -3,7 +3,7 @@ name = "SigmaOS-security-monitor"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Security monitor component for SigmaOS"
+description = "authentication-event analyzer"
 upstream = []
 
 [contract]
