@@ -7,7 +7,7 @@ description = "authentication-event analyzer"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-security-monitor"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
