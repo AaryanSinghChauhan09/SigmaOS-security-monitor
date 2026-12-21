@@ -1,6 +1,6 @@
 # SigmaOS-security-monitor Component Wiki
 
-Security monitor component for SigmaOS
+authentication-event analyzer
 
 ## Component contract
 
