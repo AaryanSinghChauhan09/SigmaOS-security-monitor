@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Security monitor component for SigmaOS
+- **Description:** authentication-event analyzer
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-security-monitor` · Version `0.1.0` · Kind `security_core` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-security-monitor
 
-- **Description:** Security monitor component for SigmaOS
+- **Description:** authentication-event analyzer
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~530 non-empty LOC
 - **Tests:** `tests/` present
