@@ -4,7 +4,7 @@ authentication-event analyzer
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-security-monitor`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
